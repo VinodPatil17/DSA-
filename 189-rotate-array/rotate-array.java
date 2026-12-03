@@ -3,7 +3,7 @@ class Solution {
         while(left < right){
             int temp = nums[left];
             nums[left] = nums[right];
-            nums[right] = temp;
+            nums[right]  = temp;
             left++;
             right--;
         }
@@ -12,8 +12,8 @@ class Solution {
         int n = nums.length;
         k = k % n;
 
-        reverse(nums, 0, n -1);
-        reverse(nums, 0, k-1);
+        reverse(nums, 0, n-1);
+        reverse(nums, 0, k -1);
         reverse(nums, k, n -1);
     }
 }
